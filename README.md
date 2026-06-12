@@ -8,7 +8,7 @@ Skill 是给 AI 的"操作手册":一个文件夹 + 一份 SKILL.md,把我个人
 
 | Skill | 用途 | 状态 |
 |-------|------|------|
-| [learning-through](./learning-through/) | 围绕上传的课件组织引导式教学:拆大纲 → 逐节讲解 → 由易到难出题 → 错点巩固 → SVG思维导图笔记 + HTML翻转复习卡片 | ✅ 可用 |
+| [learning-Through](./Learning-Through/)| 围绕上传的课件组织引导式教学:拆大纲 → 逐节讲解 → 由易到难出题 → 错点巩固 → SVG思维导图笔记 + HTML翻转复习卡片 | ✅ 可用 |
 
 ## 如何安装
 
